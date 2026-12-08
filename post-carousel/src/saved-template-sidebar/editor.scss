@@ -6,6 +6,15 @@
 	background: #fff;
 	border-bottom: 1px solid #ccc;
 	flex-shrink: 0;
+	// Since WP 7.2 the sidebar sizes itself to its widest child. Match the core
+	// sidebar width (.interface-complementary-area) so this panel cannot widen it.
+	width: 100vw;
+	max-width: 100%;
+	box-sizing: border-box;
+
+	@media (min-width: 782px) {
+		width: 280px;
+	}
 }
 
 .spspc-shortcode-panel {
@@ -57,6 +66,7 @@
 	}
 
 	.spspc-shortcode-panel__code {
+		min-width: 0; // let the ellipsis apply inside the flex chip
 		white-space: nowrap;
 		overflow: hidden;
 		text-overflow: ellipsis;

@@ -33,6 +33,24 @@
   // }
 }
 
+// WP 7.2: core draws a detached focus ring (outline with offset) on the select
+// backdrop. Replace it with a brand-colour border so focus stays visible.
+.sp-smart-post-select-field .components-select-control.custom-select-control {
+  .components-select-control__input:focus,
+  .components-select-control__input:focus-visible {
+    box-shadow: none;
+    outline: none;
+  }
+
+  .components-input-control__container:focus-within .components-input-control__backdrop {
+    box-shadow: none;
+    outline: none;
+    // !important: typography controls force `border-color: #ccc !important` on
+    // the backdrop, which would otherwise leave these selects with no focus cue.
+    border-color: var(--sp-smart-primary-2-600, #641dd7) !important;
+  }
+}
+
 .sp-is-pro {
   .sp-smart-pro-text {
     margin-left: 0;

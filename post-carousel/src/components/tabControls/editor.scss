@@ -27,6 +27,20 @@
     border-top: none;
     border-left: none;
     border-right: none;
+
+    // WP 7.2: core paints a grey hover box (::before) and its own underline
+    // (::after) on tab items. Keep the border-bottom above as the only underline.
+    &:hover {
+      box-shadow: none;
+      background: transparent;
+    }
+    &::after {
+      display: none;
+    }
+    // ::before also carries core's keyboard focus ring, so keep it for :focus-visible.
+    &:not(:focus-visible)::before {
+      display: none;
+    }
   }
   .components-tab-panel__tabs button.components-tab-panel__tabs-item:focus {
     border-bottom: 2px solid var(--sp-smart-primary-2-600) !important;

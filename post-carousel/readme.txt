@@ -2,10 +2,10 @@
 Contributors: shapedplugin, rubel_miah, shamimmiashuhagh, khalilu
 Tags:  post grid, post carousel, list category posts, gutenberg blocks, page builder
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 WC requires at least: 5.0
-WC tested up to: 11.3.0
-Stable tag: 4.0.11
+WC tested up to: 11.3
+Stable tag: 4.0.12
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -470,6 +470,13 @@ Yes, Smart Post works with WordPress multisite networks.
 
 
 == Changelog ==
+
+= 4.0.12 – Dec 07, 2026 =
+* Fixed: The Saved Template shortcode panel no longer widens the editor sidebar in WordPress 7.2.
+* Fixed: A grey box no longer appears when hovering the block settings tabs in WordPress 7.2.
+* Fixed: Select fields in block settings no longer show a detached focus ring in WordPress 7.2.
+* Fixed: Plugin cards on the Our Plugins page now line up evenly in WordPress 7.2.
+* Tested: WordPress 7.2 compatibility.
 
 = 4.0.11 – Nov 12, 2026 =
 * Fixed: A PHP warning on the Recommended plugins page when a plugin icon was missing.

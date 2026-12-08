@@ -341,28 +341,24 @@
   color: #FFC329;
   font-size: 17px;
 }
-@media screen and (min-width: 1600px) {
-  .sp-smart-post__help .plugin-card {
-      width:48%;
-      width: calc(49% - 8px)
-  }
+/* Two-column plugin cards. WP 7.2 core lays cards out with flex + gap while older
+   versions float them with margins, so use one flex layout for every version. */
+.sp-smart-post__help .spspc-recommended-plugins {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0 8px;
+}
 
-  .sp-smart-post__help .plugin-card:nth-child(odd) {
-      clear: none;
-      margin-left: 8px
-  }
+.sp-smart-post__help .spspc-recommended-plugins .plugin-card {
+  float: none;
+  margin: 0;
+  width: calc(50% - 8px);
+}
 
-  .sp-smart-post__help .plugin-card:nth-child(2n) {
-      margin-right: 0
-  }
-
-  .sp-smart-post__help .plugin-card:nth-child(3n+1) {
-      clear: both;
-      margin-left: 8px
-  }
-
-  .sp-smart-post__help .plugin-card:nth-child(3n) {
-      margin-right: 8px
+@media screen and (max-width: 782px) {
+  .sp-smart-post__help .spspc-recommended-plugins .plugin-card {
+    width: 100%;
   }
 }
 /*----------------------------------------*/

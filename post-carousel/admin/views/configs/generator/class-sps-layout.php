@@ -29,7 +29,7 @@ class SPS_Layout {
 						'type'    => 'heading',
 						'image'   => SP_PC_URL . 'admin/assets/img/logo.svg',
 						'after'   => '<i class="fa fa-life-ring"></i> Support',
-						'link'    => 'https://shapedplugin.com/support/?user=lite',
+						'link'    => 'https://wordpress.org/support/plugin/post-carousel/',
 						'class'   => 'pcp-admin-header',
 						'version' => SP_PC_VERSION,
 					),

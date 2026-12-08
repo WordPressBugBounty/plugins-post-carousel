@@ -24,7 +24,7 @@ const GetHelpItems = [
 	{
 		title: __("Technical Support", "post-carousel"),
 		Icon: TechSupport,
-		link: "https://shapedplugin.com/create-new-ticket/",
+		link: "https://wordpress.org/support/plugin/post-carousel/",
 	},
 	{
 		title: __("Setup Wizard", "post-carousel"),
